@@ -1,0 +1,16 @@
+{
+  "name": "shahi-darbar-homepage",
+  "version": "1.0.0",
+  "description": "Shahi Darbar - Premium Biryani Restaurant Homepage",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y serve ."
+  },
+  "keywords": [
+    "biryani",
+    "restaurant",
+    "homepage"
+  ],
+  "author": "Shahi Darbar Dev Team",
+  "license": "ISC"
+}

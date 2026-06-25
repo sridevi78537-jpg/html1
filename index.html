@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shahi Darbar | The Royal Biryani House</title>
+    <meta name="description" content="Experience the authentic, royal heritage of slow-cooked Dum Pukht Biryanis and exquisite Mughlai delicacies at Shahi Darbar.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="mainHeader">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-gold">Shahi</span> Darbar
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#story">Our Story</a></li>
+                    <li><a href="#art-of-dum">The Art of Dum</a></li>
+                    <li><a href="#menu">Signature Menu</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#reservation" class="nav-cta-mobile">Book Table</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Cart Button -->
+                <button class="icon-btn cart-toggle" id="cartToggleBtn" aria-label="Open Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-shopping-bag"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+
+                <!-- Book a Table CTA -->
+                <a href="#reservation" class="btn btn-gold header-booking-btn">Book A Table</a>
+
+                <!-- Mobile Menu Button -->
+                <button class="icon-btn mobile-menu-toggle" id="menuToggleBtn" aria-label="Toggle Menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather menu-icon"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content scroll-reveal">
+                <div class="badge-royal">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="gold-star"><path d="M12 .587l3.668 7.431 8.2 1.192-5.934 5.787 1.4 8.168L12 18.896l-7.334 3.857 1.4-8.168L.132 9.21l8.2-1.192z"/></svg>
+                    A Legacy of Royal Mughlai Taste
+                </div>
+                <h1 class="hero-title">A Symphony of <span class="highlight-gold">Saffron</span> &amp; Spice</h1>
+                <p class="hero-subtitle">Experience the authentic art of slow-cooked Dum Pukht Biryani. Every grain of basmati is steeped in history, layered with royal spices, and sealed with devotion.</p>
+                <div class="hero-actions">
+                    <a href="#menu" class="btn btn-gold btn-large">Explore Our Menu</a>
+                    <a href="#story" class="btn btn-outline btn-large">Our Story</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-lbl">Authentic Spices</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">1984</span>
+                        <span class="stat-lbl">Established</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">4.9 ★</span>
+                        <span class="stat-lbl">12K+ Reviews</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual scroll-reveal">
+                <div class="hero-img-wrapper">
+                    <!-- Glassmorphism backdrop circle -->
+                    <div class="backdrop-glow"></div>
+                    <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=800&q=80" alt="Shahi Darbar Signature Biryani" class="hero-main-img">
+                    
+                    <!-- Floating details -->
+                    <div class="floating-badge badge-top-right animated-float">
+                        <div class="floating-icon">🔥</div>
+                        <div class="floating-text">
+                            <h4>Slow Cooked</h4>
+                            <p>6 Hours Dum Method</p>
+                        </div>
+                    </div>
+                    
+                    <div class="floating-badge badge-bottom-left animated-float-delayed">
+                        <div class="floating-icon">🌱</div>
+                        <div class="floating-text">
+                            <h4>Pure Saffron</h4>
+                            <p>Hand-sourced Kashmiri</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Banner / Quick Highlights -->
+    <section class="highlights-banner">
+        <div class="container grid-3">
+            <div class="highlight-card scroll-reveal">
+                <div class="highlight-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gold-stroke"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                </div>
+                <h3>Royal Ingredients</h3>
+                <p>Aged long-grain Basmati rice, premium Kashmiri saffron, and organic hand-ground spices blend together.</p>
+            </div>
+            
+            <div class="highlight-card scroll-reveal">
+                <div class="highlight-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gold-stroke"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <h3>The Dum Tradition</h3>
+                <p>Cooked in heavy copper handis sealed with wheat dough, locking in the rich aromas and steam.</p>
+            </div>
+            
+            <div class="highlight-card scroll-reveal">
+                <div class="highlight-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gold-stroke"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                </div>
+                <h3>Artisan Hospitality</h3>
+                <p>An experience designed to evoke the grandeur of royal courts, from greeting to final cardamoms.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Story Section -->
+    <section class="story-section" id="story">
+        <div class="container story-container">
+            <div class="story-visual scroll-reveal">
+                <div class="story-img-collage">
+                    <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=600&q=80" alt="Spices preparation" class="story-img-1">
+                    <img src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=600&q=80" alt="Biryani spices" class="story-img-2">
+                </div>
+            </div>
+            
+            <div class="story-content scroll-reveal">
+                <div class="section-header">
+                    <span class="subtitle-gold">Our Legacy</span>
+                    <h2 class="section-title">Cooking For The Royals Since Generations</h2>
+                </div>
+                <p>The culinary journey of <strong>Shahi Darbar</strong> dates back to the royal kitchens of Lucknow, where our master chefs’ ancestors perfected the art of <strong>Dum Pukht</strong> cooking for the Nawabs.</p>
+                <p>We honor this rich heritage by using traditional copper vessels (<em>deghs</em>), slow cooking over wood-fire and charcoal embers, and retaining the secret blend of 32 proprietary spices that makes our biryani uniquely aromatic and unforgettable.</p>
+                <div class="story-signature">
+                    <div class="sig-name">Ustad Khansahab</div>
+                    <div class="sig-title">Head Chef &amp; Custodian of Secret Recipes</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Art of Dum (Interactive Process) -->
+    <section class="art-of-dum-section" id="art-of-dum">
+        <div class="container">
+            <div class="section-header center">
+                <span class="subtitle-gold">The Process</span>
+                <h2 class="section-title">The Sacred Art of Dum Pukht</h2>
+                <p class="section-desc">Experience the steps of culinary alchemy that elevate our biryani from food to fine art. Click each stage to uncover the secrets.</p>
+            </div>
+
+            <!-- Tab Buttons -->
+            <div class="dum-tabs-nav">
+                <button class="dum-tab-btn active" data-step="1">
+                    <span class="step-num">01</span>
+                    <span class="step-title">The Marination</span>
+                </button>
+                <button class="dum-tab-btn" data-step="2">
+                    <span class="step-num">02</span>
+                    <span class="step-title">The Layering</span>
+                </button>
+                <button class="dum-tab-btn" data-step="3">
+                    <span class="step-num">03</span>
+                    <span class="step-title">The Sealing</span>
+                </button>
+                <button class="dum-tab-btn" data-step="4">
+                    <span class="step-num">04</span>
+                    <span class="step-title">The Dum</span>
+                </button>
+            </div>
+
+            <!-- Tab Content Pane -->
+            <div class="dum-tabs-content">
+                <div class="dum-tab-pane active" id="dum-step-1">
+                    <div class="dum-pane-grid">
+                        <div class="dum-pane-info">
+                            <span class="pane-step-label">Stage 01 — Jazb (Absorption)</span>
+                            <h3>Infusing Senses into the Meat</h3>
+                            <p>Succulent cuts of meat are steeped for 12 hours in a thick marinade of rich curd, fresh mint, coriander, ginger-garlic paste, and our proprietary spice blend. This tenderizes the meat, allowing the flavors to penetrate deep to the bone.</p>
+                            <ul class="pane-highlights">
+                                <li><strong>Proprietary Masala:</strong> 32 rare herbs and ground spices.</li>
+                                <li><strong>Tenderization:</strong> Raw green papaya paste is used for unmatched tenderness.</li>
+                            </ul>
+                        </div>
+                        <div class="dum-pane-visual">
+                            <img src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=600&q=80" alt="Marinated spices and meat">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dum-tab-pane" id="dum-step-2">
+                    <div class="dum-pane-grid">
+                        <div class="dum-pane-info">
+                            <span class="pane-step-label">Stage 02 — Tabaq (Layers)</span>
+                            <h3>A Symphony of Fragrant Basmati</h3>
+                            <p>Premium long-grain Basmati rice, aged for 2 years, is parboiled with whole cardamoms, cinnamon, and bay leaves. It is then meticulously layered over the marinated meat, topped with saffron milk, ghee, crisp golden caramelized onions (<em>birista</em>), mint, and cilantro.</p>
+                            <ul class="pane-highlights">
+                                <li><strong>Royal Rice:</strong> Every grain elongates to double its size.</li>
+                                <li><strong>Kashmiri Saffron:</strong> Provides the rich golden streaks and signature aroma.</li>
+                            </ul>
+                        </div>
+                        <div class="dum-pane-visual">
+                            <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=600&q=80" alt="Layering basmati rice and saffron">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dum-tab-pane" id="dum-step-3">
+                    <div class="dum-pane-grid">
+                        <div class="dum-pane-info">
+                            <span class="pane-step-label">Stage 03 — Pardah (The Veil)</span>
+                            <h3>The Sacred Dough Seal</h3>
+                            <p>The heavy copper handi (<em>degh</em>) is sealed airtight using a thick ribbon of freshly kneaded wheat dough (<em>atta</em>). This creates a completely sealed environment inside, preventing any aromatic steam from escaping during the long cooking hours.</p>
+                            <ul class="pane-highlights">
+                                <li><strong>Aroma Capture:</strong> 100% of the natural juices and oils remain inside.</li>
+                                <li><strong>Pressure Cooking:</strong> The internal steam pressure cooks the food in its own moisture.</li>
+                            </ul>
+                        </div>
+                        <div class="dum-pane-visual">
+                            <img src="https://images.unsplash.com/photo-1512152272829-e3139592d56f?auto=format&fit=crop&w=600&q=80" alt="Handi sealed with wheat dough">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dum-tab-pane" id="dum-step-4">
+                    <div class="dum-pane-grid">
+                        <div class="dum-pane-info">
+                            <span class="pane-step-label">Stage 04 — Dum (Slow Breath)</span>
+                            <h3>Alchemy Over Embers</h3>
+                            <p>The sealed pot is placed over charcoal embers (<em>coal</em>) while live hot coals are also placed on the lid. This dual-heat technique ensures uniform heat distribution. The meat and rice slow-cook in their own steam for hours, allowing the textures and tastes to marry.</p>
+                            <ul class="pane-highlights">
+                                <li><strong>Dual Embers:</strong> Equalized top-and-bottom convection cooking.</li>
+                                <li><strong>Perfect Texture:</strong> The rice is fluffy and separate, while the meat falls off the bone.</li>
+                            </ul>
+                        </div>
+                        <div class="dum-pane-visual">
+                            <img src="https://images.unsplash.com/photo-1547825407-2d060104b7f8?auto=format&fit=crop&w=600&q=80" alt="Slow cooking over charcoal embers">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header center">
+                <span class="subtitle-gold">Royal Cuisines</span>
+                <h2 class="section-title">Our Signature Offerings</h2>
+                <p class="section-desc">Handcrafted delicacies cooked with precision. Select a category below to explore the flavors of Shahi Darbar.</p>
+            </div>
+
+            <!-- Menu Filters -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All Dishes</button>
+                <button class="filter-btn" data-filter="biryani">Royal Biryanis</button>
+                <button class="filter-btn" data-filter="kebabs">Exquisite Kebabs</button>
+                <button class="filter-btn" data-filter="desserts">Zafrani Desserts</button>
+                <button class="filter-btn" data-filter="beverages">Beverages</button>
+            </div>
+
+            <!-- Menu Grid Container -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Javascript will render cards here dynamically. Fallback cards: -->
+                
+                <!-- Card 1 -->
+                <div class="menu-item-card" data-category="biryani">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=600&q=80" alt="Hyderabadi Chicken Dum Biryani">
+                        <span class="card-tag">Bestseller</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="spice-lvl">Spice: 🌶️🌶️</span>
+                        </div>
+                        <h3>Hyderabadi Chicken Dum Biryani</h3>
+                        <p class="card-desc">Succulent chicken cooked in raw marinade, layered with long grain basmati rice, saffron, and mint under a dough seal.</p>
+                        <div class="card-footer">
+                            <span class="card-price">$18.99</span>
+                            <button class="btn btn-gold btn-sm add-to-cart-btn" data-id="bir1" data-name="Hyderabadi Chicken Biryani" data-price="18.99" data-img="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=600&q=80">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="menu-item-card" data-category="biryani">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=600&q=80" alt="Awadhi Mutton Dum Biryani">
+                        <span class="card-tag">Chef's Special</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="spice-lvl">Spice: 🌶️</span>
+                        </div>
+                        <h3>Awadhi Mutton Dum Biryani</h3>
+                        <p class="card-desc">Mildly spiced mutton slow-cooked with aromatic stock (<em>yakhni</em>), layered with milk-and-saffron infused rice.</p>
+                        <div class="card-footer">
+                            <span class="card-price">$22.99</span>
+                            <button class="btn btn-gold btn-sm add-to-cart-btn" data-id="bir2" data-name="Awadhi Mutton Biryani" data-price="22.99" data-img="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=600&q=80">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="menu-item-card" data-category="kebabs">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=600&q=80" alt="Royal Seekh Kebab">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="spice-lvl">Spice: 🌶️🌶️</span>
+                        </div>
+                        <h3>Royal Seekh Kebab Platter</h3>
+                        <p class="card-desc">Minced goat meat blended with chef's signature spices, skewered and grilled over slow charcoal embers.</p>
+                        <div class="card-footer">
+                            <span class="card-price">$16.49</span>
+                            <button class="btn btn-gold btn-sm add-to-cart-btn" data-id="keb1" data-name="Royal Seekh Kebab Platter" data-price="16.49" data-img="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=600&q=80">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="menu-item-card" data-category="kebabs">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=600&q=80" alt="Chicken Tikka Lashkari">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="spice-lvl">Spice: 🌶️🌶️🌶️</span>
+                        </div>
+                        <h3>Chicken Tikka Lashkari</h3>
+                        <p class="card-desc">Boneless chicken thigh chunks marinated in spicy yogurt, grilled in tandoor till perfectly charred.</p>
+                        <div class="card-footer">
+                            <span class="card-price">$14.99</span>
+                            <button class="btn btn-gold btn-sm add-to-cart-btn" data-id="keb2" data-name="Chicken Tikka Lashkari" data-price="14.99" data-img="https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=600&q=80">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="menu-item-card" data-category="desserts">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1601356616077-695728ecf769?auto=format&fit=crop&w=600&q=80" alt="Shahi Tukda Rabri">
+                        <span class="card-tag">Royal Dessert</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="spice-lvl">Spice: None</span>
+                        </div>
+                        <h3>Shahi Tukda with Rabri</h3>
+                        <p class="card-desc">Golden fried bread slices soaked in cardamom-infused syrup, topped with thick condensed rabri and silver leaf.</p>
+                        <div class="card-footer">
+                            <span class="card-price">$8.99</span>
+                            <button class="btn btn-gold btn-sm add-to-cart-btn" data-id="des1" data-name="Shahi Tukda Rabri" data-price="8.99" data-img="https://images.unsplash.com/photo-1601356616077-695728ecf769?auto=format&fit=crop&w=600&q=80">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="menu-item-card" data-category="desserts">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80" alt="Zafrani Phirni">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="spice-lvl">Spice: None</span>
+                        </div>
+                        <h3>Zafrani Phirni</h3>
+                        <p class="card-desc">Creamy, slow-cooked ground rice pudding flavored with kashmiri saffron, almonds, served cold in clay cups.</p>
+                        <div class="card-footer">
+                            <span class="card-price">$7.49</span>
+                            <button class="btn btn-gold btn-sm add-to-cart-btn" data-id="des2" data-name="Zafrani Phirni" data-price="7.49" data-img="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="menu-item-card" data-category="beverages">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=600&q=80" alt="Rose Cardamom Lassi">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="spice-lvl">Spice: None</span>
+                        </div>
+                        <h3>Rose Cardamom Lassi</h3>
+                        <p class="card-desc">Thick churned sweet yogurt drink flavored with premium rose syrup, crushed cardamoms and rose petals.</p>
+                        <div class="card-footer">
+                            <span class="card-price">$5.99</span>
+                            <button class="btn btn-gold btn-sm add-to-cart-btn" data-id="bev1" data-name="Rose Cardamom Lassi" data-price="5.99" data-img="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=600&q=80">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Slider Section -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header center">
+                <span class="subtitle-gold">Testimonials</span>
+                <h2 class="section-title">Words From Our Royal Guests</h2>
+            </div>
+            
+            <div class="testimonial-slider-container">
+                <div class="testimonial-slider" id="testimonialSlider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="quote-icon">“</div>
+                        <p class="testimonial-text">The Hyderabadi Mutton Biryani here is pure poetry. Every grain of rice stands separate, holding the saffron's grace, and the mutton is soft as butter. It reminds me of the authentic taste in Old Hyderabad.</p>
+                        <div class="guest-info">
+                            <div class="guest-avatar">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Adnan Khan">
+                            </div>
+                            <div>
+                                <h4 class="guest-name">Adnan Khan</h4>
+                                <p class="guest-title">Food Critic &amp; Author</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="quote-icon">“</div>
+                        <p class="testimonial-text">Unbelievable dining experience. The Art of Dum timeline shows they take their heritage seriously, and you can taste it. The seekh kebabs are charred beautifully, and the Shahi Tukda was a royal finish.</p>
+                        <div class="guest-info">
+                            <div class="guest-avatar">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="Priya Sharma">
+                            </div>
+                            <div>
+                                <h4 class="guest-name">Priya Sharma</h4>
+                                <p class="guest-title">Connoisseur of Mughlai Cuisine</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="quote-icon">“</div>
+                        <p class="testimonial-text">Shahi Darbar sets a gold standard for Dum Biryanis. The aroma when they open the dough seal is magical. Booking a table is simple, and the hospitality is exceptionally royal.</p>
+                        <div class="guest-info">
+                            <div class="guest-avatar">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="Marcus Aurelius">
+                            </div>
+                            <div>
+                                <h4 class="guest-name">Marcus Finch</h4>
+                                <p class="guest-title">Frequent Culinary Traveler</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="slider-control-btn" id="prevSlideBtn" aria-label="Previous Review">←</button>
+                    <div class="slider-dots" id="sliderDots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                    <button class="slider-control-btn" id="nextSlideBtn" aria-label="Next Review">→</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table Reservation Section -->
+    <section class="reservation-section" id="reservation">
+        <div class="container reservation-container">
+            <div class="reservation-info scroll-reveal">
+                <div class="section-header">
+                    <span class="subtitle-gold">Fine Dining</span>
+                    <h2 class="section-title">Reserve A Royal Table</h2>
+                    <p>Escape into a world of Nawabi royalty. Book your table in advance to secure our private dining chambers or traditional floor seating (<em>Diwan</em>).</p>
+                </div>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <p>786 Royal Palace Avenue, Suite 10, Regency Center</p>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <p>+1 (800) 555-SHAHI (7424)</p>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <p>reservations@shahidarbar.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <p><strong>Mon - Thu:</strong> 11:30 AM - 10:00 PM</p>
+                            <p><strong>Fri - Sun:</strong> 11:00 AM - 11:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="reservation-form-container scroll-reveal">
+                <form class="reservation-form" id="bookingForm" novalidate>
+                    <div class="form-grid">
+                        <div class="form-group full-width">
+                            <label for="bookingName">Full Name</label>
+                            <input type="text" id="bookingName" name="name" placeholder="E.g., Nawab Mansoor Khan" required>
+                            <span class="error-msg" id="nameError">Name is required.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingEmail">Email Address</label>
+                            <input type="email" id="bookingEmail" name="email" placeholder="E.g., mansoor@royal.com" required>
+                            <span class="error-msg" id="emailError">Please enter a valid email.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingPhone">Phone Number</label>
+                            <input type="tel" id="bookingPhone" name="phone" placeholder="E.g., +1 234-567-8910" required>
+                            <span class="error-msg" id="phoneError">Please enter a valid phone number.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingGuests">Number of Guests</label>
+                            <select id="bookingGuests" name="guests" required>
+                                <option value="" disabled selected>Select Guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6+ Guests (Private Chamber)</option>
+                            </select>
+                            <span class="error-msg" id="guestsError">Please select number of guests.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingDate">Date</label>
+                            <input type="date" id="bookingDate" name="date" required>
+                            <span class="error-msg" id="dateError">Please select a valid date.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingTime">Preferred Time</label>
+                            <select id="bookingTime" name="time" required>
+                                <option value="" disabled selected>Select Time Slot</option>
+                                <option value="lunch-1">11:30 AM</option>
+                                <option value="lunch-2">1:00 PM</option>
+                                <option value="lunch-3">2:30 PM</option>
+                                <option value="dinner-1">6:00 PM</option>
+                                <option value="dinner-2">7:30 PM</option>
+                                <option value="dinner-3">9:00 PM</option>
+                            </select>
+                            <span class="error-msg" id="timeError">Please select a time slot.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="seatingPreference">Seating Zone</label>
+                            <select id="seatingPreference" name="seating">
+                                <option value="royal-hall">Royal Main Hall</option>
+                                <option value="nawabi-diwan">Nawabi Diwan (Floor Seating)</option>
+                                <option value="private-chamber">Private Chamber (Requires 4+ guests)</option>
+                                <option value="courtyard">Open Courtyard</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-gold btn-block form-submit-btn">
+                        <span class="btn-text">Confirm Royal Booking</span>
+                        <div class="spinner" id="formSpinner"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo"><span class="logo-gold">Shahi</span> Darbar</a>
+                <p>Preserving and celebrating the culinary heritage of Mughlai kings. Slow cooked, soul satisfied.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Quick Nav</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#story">Our Legacy</a></li>
+                    <li><a href="#art-of-dum">The Dum Art</a></li>
+                    <li><a href="#menu">Signature Menu</a></li>
+                    <li><a href="#reservation">Reservations</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h3>Subscribe For Royal Updates</h3>
+                <p>Join the Shahi Darbar club to receive private event invites, seasonal recipes, and special discounts.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required aria-label="Email for newsletter">
+                    <button type="submit" class="btn btn-gold">Join</button>
+                </form>
+                <span class="newsletter-success" id="newsletterSuccess">Welcome to the inner circle!</span>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 Shahi Darbar Restaurant. All rights reserved.</p>
+                <p>Designed with ❤️ for Royal Food Lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Drawer (Right Side Slide-out) -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-header">
+            <h3>Your Royal Feast (<span id="cartCount">0</span>)</h3>
+            <button class="close-btn" id="cartCloseBtn" aria-label="Close Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-x"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+        </div>
+        
+        <div class="cart-drawer-items" id="cartDrawerItems">
+            <!-- Empty Cart State -->
+            <div class="cart-empty-state" id="cartEmptyState">
+                <div class="empty-cart-icon">🍲</div>
+                <p>Your basket is empty.</p>
+                <p class="empty-sub">Add some royal biryani and seekh kebabs to start your feast.</p>
+                <a href="#menu" class="btn btn-gold btn-sm" id="shopNowBtn">Explore Menu</a>
+            </div>
+            
+            <!-- Cart Items Container -->
+            <div class="cart-items-list" id="cartItemsList"></div>
+        </div>
+
+        <div class="cart-drawer-footer" id="cartDrawerFooter">
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Royal Tax (10%)</span>
+                    <span id="cartTax">$0.00</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Total Amount</span>
+                    <span id="cartTotal">$0.00</span>
+                </div>
+            </div>
+            <button class="btn btn-gold btn-block checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Backdrop for drawer/modal overlay -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <!-- Booking Confirmation Modal -->
+    <div class="booking-modal" id="bookingModal">
+        <div class="modal-content">
+            <div class="modal-badge">✓</div>
+            <h2>Table Reserved Successfully!</h2>
+            <p>Greetings, <strong id="confName">Nawab Mansoor Khan</strong>. A table for <strong id="confGuests">2 guests</strong> has been reserved for you on <strong id="confDate">2026-06-28</strong> at <strong id="confTime">7:30 PM</strong> in our <strong id="confSeating">Royal Main Hall</strong>.</p>
+            <p class="modal-notice">A confirmation email and SMS with your Royal Table Ticket has been dispatched. We look forward to serving you.</p>
+            <button class="btn btn-gold btn-block" id="closeModalBtn">Dine at Shahi Darbar</button>
+        </div>
+    </div>
+
+    <!-- Script file -->
+    <script src="app.js"></script>
+</body>
+</html>
